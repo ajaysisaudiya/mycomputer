@@ -1,0 +1,359 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Basics</title>
+    <link rel="stylesheet" href="index.css">
+</head>
+<body>
+<div class="header">
+    <div class="logo">Basics</div>
+        <div class="scrollText">
+        <div class="stext">Basics...</div>
+    </div>         
+</div>  <!-- End of header -->    
+<div class="container">
+  <div class="leftsidebar">
+    <div class="topdiv">    
+      <h2>Basics</h2>
+      <div id="topic">
+            <a href="index.html">Home</a>,            
+            <a href="gerund.html">Gerund</a>, <a href="participles.html">Participle</a>, <a href="infinitive.html">Infinitive</a>,
+            <a href="active-voice.html">Active voice</a>, <a href="passive-voice.html">Passive voice</a>, <a href="parts-of-speech.html">Parts of speech</a>,
+            <a href="conditional-sentences.html">Conditional sentences</a>, <a href="modals.html">Modals</a>, <a href="tag-sentences.html">Tag sentences</a>,
+            <a href="use-of-being.html">Use of being</a>, <a href="use-of-been.html">Use of been</a>, <a href="use-of-be.html">Use of be</a>,<a href="vocabulary.html">Vocabulary</a>, <a href="causative-verbs.html">Causative verbs</a>,
+            <a href="direct-and-indirect.html">Direct and indirect</a>, <a href="types-of-sentences.html">Types of sentences</a>, <a href="#"></a>, 
+            <a href="short-stories.html">Short stories</a>, <a href="quotes.html">Quotes</a>, <a href="questions.html">Questions</a>,
+             <a href="lyrics.html">Lyrics</a>, <a href="verbs.html">Verbs</a>,<a href="#"></a>, <a href="#"></a>,
+      </div>   
+
+    <div class="conjunctions">Also, too, as well, Still, until, unless, rather, by, yet, lest, since, so, hence, instead of, besides, despite, inspite   of, meanwhile, moreover, further, furthermore
+    </div>
+
+    <div id="importantWords"> 
+        Refer to, Regard, Endure, Awkword, Awsome, trivial, tiny, a bit, a   little bit, at all, at lease, overcome, outcome,  
+    </div>
+
+  </div><!-- Top Div -->
+  </div><!--End of left side bar-->
+
+  <div class="content">
+      <div class="accordion">
+        <details open>
+          <summary>1. Basic Terms</summary>
+          <div class="acc-body">
+              
+                <div class="container2">
+                  <header>
+                    <h1>Basic Web Terms: Page, Links &amp; Websites</h1>
+                    <p>
+                      Understanding the web starts with a few core building blocks: a <strong>web page</strong> is
+                      a single document on the internet, a <strong>link</strong> connects pages together, and a
+                      <strong>website</strong> groups related pages under one common address.
+                    </p>
+                  </header>
+
+                  <!-- SECTION 1: WEB PAGE, LINK, WEBSITE -->
+                  <section>
+                    <h2>1. Web Page, Hyperlink, and Website</h2>
+                    <p>
+                      A <span class="highlight">web page</span> is an individual document written in HTML (and
+                      styled with CSS) that a web browser displays on your screen—such as a home page, an article,
+                      or a contact form.
+                    </p>
+                    <p>
+                      A <span class="highlight">link (hyperlink)</span> is a clickable piece of text, button, or
+                      image created with the HTML <code>&lt;a&gt;</code> tag that jumps to another section on the
+                      same page, opens another page on the same site, or navigates to a completely different
+                      website.
+                    </p>
+                    <p>
+                      A <span class="highlight">website</span> is a connected collection of web pages stored on a
+                      web server and grouped under a single shared domain name (for example,
+                      <code>example.com</code>).
+                    </p>
+
+                    <div class="diagram-box">
+                      <svg viewBox="0 0 740 220" aria-label="How a website connects multiple web pages via links">
+                        <!-- Website Outer Container -->
+                        <rect x="40" y="25" width="440" height="170" rx="14" fill="rgba(56, 189, 248, 0.08)" stroke="#38bdf8" stroke-width="2" stroke-dasharray="6 4" />
+                        <text x="60" y="50" fill="#7dd3fc" font-size="13.5" font-weight="bold">Website (example.com)</text>
+
+                        <!-- Home Page -->
+                        <rect x="65" y="75" width="110" height="85" rx="8" fill="#1e293b" stroke="#38bdf8" stroke-width="2" />
+                        <text x="120" y="112" text-anchor="middle" fill="#f1f5f9" font-size="13" font-weight="bold">Home Page</text>
+                        <text x="120" y="132" text-anchor="middle" fill="#94a3b8" font-size="11">index.html</text>
+
+                        <!-- About Page -->
+                        <rect x="215" y="75" width="110" height="85" rx="8" fill="#1e293b" stroke="#fbbf24" stroke-width="2" />
+                        <text x="270" y="112" text-anchor="middle" fill="#f1f5f9" font-size="13" font-weight="bold">About Page</text>
+                        <text x="270" y="132" text-anchor="middle" fill="#94a3b8" font-size="11">about.html</text>
+
+                        <!-- Contact Page -->
+                        <rect x="350" y="75" width="110" height="85" rx="8" fill="#1e293b" stroke="#fbbf24" stroke-width="2" />
+                        <text x="405" y="112" text-anchor="middle" fill="#f1f5f9" font-size="13" font-weight="bold">Contact Page</text>
+                        <text x="405" y="132" text-anchor="middle" fill="#94a3b8" font-size="11">contact.html</text>
+
+                        <!-- Internal Links -->
+                        <line x1="175" y1="115" x2="215" y2="115" stroke="#4ade80" stroke-width="2.5" />
+                        <polygon points="215,115 206,110 206,120" fill="#4ade80" />
+                        <text x="195" y="104" text-anchor="middle" fill="#4ade80" font-size="10.5">Link</text>
+
+                        <!-- External Website -->
+                        <rect x="555" y="75" width="145" height="85" rx="8" fill="#1e293b" stroke="#f87171" stroke-width="2" />
+                        <text x="627" y="112" text-anchor="middle" fill="#f1f5f9" font-size="13" font-weight="bold">External Site</text>
+                        <text x="627" y="132" text-anchor="middle" fill="#fca5a5" font-size="11">other-site.org</text>
+
+                        <!-- External Link -->
+                        <line x1="460" y1="115" x2="555" y2="115" stroke="#f87171" stroke-width="2.5" stroke-dasharray="4 3" />
+                        <polygon points="555,115 546,110 546,120" fill="#f87171" />
+                        <text x="515" y="104" text-anchor="middle" fill="#fca5a5" font-size="10.5">External Link</text>
+                      </svg>
+                      <p class="caption">
+                        Figure 1: A website groups multiple HTML web pages connected internally and externally via hyperlinks.
+                      </p>
+                    </div>
+                  </section>
+
+                  <!-- SECTION 2: URL, DOMAIN NAME, AND HOME PAGE -->
+                  <section>
+                    <h2>2. URL, Domain Name, and Home Page</h2>
+                    <p>
+                      A <span class="highlight">URL (Uniform Resource Locator)</span> is the full web address
+                      typed into a browser to locate a specific page or file—for example,
+                      <code>https://example.com</code>.
+                    </p>
+                    <p>
+                      The <span class="highlight">domain name</span> (<code>example.com</code>) is the human-friendly
+                      name of the website, while the <span class="highlight">home page</span> is the main entry
+                      page (usually <code>index.html</code>) that visitors see first when opening the domain.
+                    </p>
+                  </section>
+
+                  <!-- SECTION 3: BROWSER, SERVER, AND HOSTING -->
+                  <section>
+                    <h2>3. Web Browser, Web Server, and Hosting</h2>
+                    <p>
+                      A <span class="highlight">web browser</span> (such as Chrome, Firefox, Edge, or Safari) is
+                      the software application on your device that requests web pages and renders HTML, CSS, and
+                      JavaScript into a visual page.
+                    </p>
+                    <p>
+                      A <span class="highlight">web server</span> is a specialized computer connected to the
+                      internet 24/7 that stores website files (<span class="highlight">web hosting</span>) and
+                      sends them to browsers whenever someone visits the site's URL.
+                    </p>
+                  </section>
+
+                  <!-- SECTION 4: QUICK REFERENCE -->
+                  <section>
+                    <h2>4. Essential Web Terms at a Glance</h2>
+                    <div class="grid-3">
+                      <div class="info-card">
+                        <h3>Web Page &amp; Website</h3>
+                        <p>
+                          A <strong>web page</strong> is one single HTML file; a <strong>website</strong> is the
+                          complete collection of related pages under one domain name.
+                        </p>
+                      </div>
+
+                      <div class="info-card">
+                        <h3>Hyperlink &amp; URL</h3>
+                        <p>
+                          A <strong>URL</strong> is the exact address of a resource, and a <strong>link</strong>
+                          is the clickable element that takes a user to that URL.
+                        </p>
+                      </div>
+
+                      <div class="info-card">
+                        <h3>Browser &amp; Server</h3>
+                        <p>
+                          The <strong>browser</strong> is the client app that displays pages on your screen, while
+                          the <strong>server</strong> stores and delivers the website files.
+                        </p>
+                      </div>
+                    </div>
+                  </section>
+
+                  <footer>
+                    Web Fundamentals Reference • Built with Semantic HTML5 &lt;p&gt; Tags &amp; SVG
+                  </footer>
+                </div>
+
+
+          </div>
+        </details>
+
+        <details>
+          <summary>2. Active & Passive Voice</summary>
+          <div class="acc-body">
+            <p>Yahan Active aur Passive voice ka poora chapter likhein...</p>
+          </div>
+        </details>
+
+        <details>
+          <summary>3. Participles, Gerund & Infinitive</summary>
+          <div class="acc-body">
+            <p>Yahan detail notes aur examples daalein...</p>
+          </div>
+        </details>
+        
+      </div>
+
+
+ 
+
+  </div> <!--End of Content-->
+
+  <div class="rightsidebar">
+    <div id="questions"> 
+      <strong>Daily Questions Practice:</strong>
+      <a href="#">What do you do?</a> 
+      <a href="#">Which class do you study?</a>
+      <a href="#">Where do you live?</a><a href="#">Who is this?</a>
+      <a href="#">When will you come?</a><a href="#">Why did you do this?</a><a href="#">Who is coming?</a>
+      <a href="#">With whom are you?</a><a href="#">What do you want?</a><a href="#">Whom do you know?</a>
+      <a href="#">How much is this?</a><a href="#">How did you come?</a><a href="#">How long will you take?</a>
+      <a href="#">Which class are you in?</a><a href="#">Which color do you like</a><a href="#">How much does this cost?</a>
+      <a href="#">Who knocked the door?</a>
+    </div>
+  </div><!--End of right side bar-->
+</div>
+  
+  
+</body>
+  
+</html>
+
+<style>
+  :root {
+  --bg: #0b1120;
+  --card: #151f36;
+  --card-alt: #1d2a48;
+  --text: #f1f5f9;
+  --muted: #94a3b8;
+  --accent: #38bdf8;
+  --gold: #fbbf24;
+  --border: rgba(148, 163, 184, 0.22);
+}
+
+
+.container2 {
+  max-width: 920px;
+  margin: 0 auto;
+}
+
+header {
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: 16px;
+  padding: 2rem;
+  text-align: center;
+  margin-bottom: 1.75rem;
+}
+
+header h1 {
+  font-size: clamp(1.9rem, 4vw, 2.6rem);
+  color: var(--accent);
+  margin-bottom: 0.75rem;
+}
+
+header p {
+  max-width: 720px;
+  margin: 0 auto;
+  color: #cbd5e1;
+  font-size: 1.05rem;
+}
+
+section {
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: 16px;
+  padding: 1.75rem;
+  margin-bottom: 1.5rem;
+}
+
+h2 {
+  font-size: 1.4rem;
+  color: #f8fafc;
+  margin-bottom: 0.9rem;
+  border-left: 4px solid var(--accent);
+  padding-left: 0.75rem;
+}
+
+p {
+  margin-bottom: 0.9rem;
+  color: #e2e8f0;
+}
+
+p:last-child {
+  margin-bottom: 0;
+}
+
+.highlight {
+  color: #7dd3fc;
+  font-weight: 600;
+}
+
+code {
+  font-family: "Courier New", monospace;
+  background: rgba(15, 23, 42, 0.85);
+  color: #fbbf24;
+  padding: 0.15rem 0.45rem;
+  border-radius: 6px;
+  border: 1px solid var(--border);
+  font-size: 0.92em;
+}
+
+.diagram-box {
+  background: #090e1a;
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 1rem;
+  margin: 1.25rem 0;
+  text-align: center;
+}
+
+.diagram-box svg {
+  width: 100%;
+  max-width: 740px;
+  height: auto;
+  display: block;
+  margin: 0 auto;
+}
+
+.caption {
+  font-size: 0.88rem;
+  color: var(--muted);
+  margin-top: 0.5rem;
+}
+
+.grid-3 {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 1rem;
+  margin-top: 1rem;
+}
+
+.info-card {
+  background: var(--card-alt);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 1.2rem;
+}
+
+.info-card h3 {
+  font-size: 1.08rem;
+  color: var(--gold);
+  margin-bottom: 0.5rem;
+}
+
+footer {
+  text-align: center;
+  color: var(--muted);
+  font-size: 0.9rem;
+  margin-top: 2rem;
+}
+
+</style>
